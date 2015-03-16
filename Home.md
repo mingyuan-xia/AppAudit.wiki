@@ -1,4 +1,8 @@
-We design AppAudit, a program analysis tool that checks if an Android application leaks sensitive personal data. AppAudit is designed to help mobile users to avoid installing such apps, assist app store operators to filter out zero-day privacy threats and prevent app developers from accidentally using data-leaking libraries. AppAudit will appear at IEEE Symposium on Security and Privacy (S&P) 2015.
+We design AppAudit, a program analysis framework that checks if an Android application leaks sensitive personal data. AppAudit is designed with minimalism, using least possible memory and least amount of time. Current prototype could vet a real app with 256MB memory in 5 seconds on average. AppAudit can be used for three use cases:
+* mobile app developers could use AppAudit to check if their apps include any data-leaking libraries or modules
+* the app market could use AppAudit to vet newly uploaded apps and remove data-leaking ones
+* mobile users could use AppAudit to avoid installing data-leaking apps
+AppAudit will appear at IEEE Symposium on Security and Privacy (S&P) 2015.
 
 ![](http://mingyuan-xia.github.io/me/img/appaudit-intro.png)
 
